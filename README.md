@@ -4,13 +4,13 @@
 
 
 
-A fully custom admin panel for managing an online shop — originally built in **2020** for a kids clothing store. Open-sourced as an educational reference for building your own e-commerce back office instead of using Shopify.
+A fully custom admin panel for managing an online shop - originally built in **2020** for a kids clothing store. Open-sourced as an educational reference for building your own e-commerce back office instead of using Shopify.
 
 This repository is a **Lerna monorepo** using **Yarn v1 (classic)** workspaces. It contains the core parts of a custom admin + API stack:
 
-- `packages/server` — Express + MongoDB backend API
-- `packages/admin` — React-based admin dashboard UI
-- `packages/core` — Shared modules (models, utilities)
+- `packages/server` - Express + MongoDB backend API
+- `packages/admin` - React-based admin dashboard UI
+- `packages/core` - Shared modules (models, utilities)
 
 ---
 
@@ -102,7 +102,7 @@ custom-eshop-admin/
 ## ⚠️ Notes & Compatibility
 
 - The project was originally implemented in **2020** and targets the ecosystem state at that time (Yarn v1 + Lerna). Some packages or configs may need updates before production use.
-- Code is intended for **education & inspiration**. Review dependencies, update security-sensitive packages, and test thoroughly before using in production.
+- Code is intended for **education & inspiration**. Review dependencies, update security-sensitive packages and test thoroughly before using in production.
 
 ---
 
@@ -129,6 +129,6 @@ This project is released under the **MIT License**. See `LICENSE` for details.
 
 ## 💡 Why open source this?
 
-This repo demonstrates a fully custom admin panel implementation (data models, APIs, admin UI, and payment flow). It's useful for developers who want full control over their e-commerce stack and prefer not to rely on SaaS platforms like Shopify.
+This repo demonstrates a fully custom admin panel implementation (data models, APIs, admin UI and payment flow). It's useful for developers who want full control over their e-commerce stack and prefer not to rely on SaaS platforms like Shopify.
 
 ---
