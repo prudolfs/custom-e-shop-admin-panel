@@ -93,7 +93,7 @@ custom-eshop-admin/
 │   └── core/       # Shared modules & utilities
 ├── lerna.json
 ├── package.json
-├── e-shop.gif      # demo GIF (you said you created this)
+├── e-shop.gif      # demo GIF
 └── README.md
 ```
 
